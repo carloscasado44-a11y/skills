@@ -90,6 +90,7 @@ see [attribution and licensing](#attribution--licensing) before redistributing.
 | [image](./skills/image) | Umbrella skill for every kind of image — routes each request to `image_generate`, `render_html_image`, a diagram, a chart or `canvas-design`, then prompting, QA and delivery rules for generated pictures. | coreyhaines31/marketingskills |
 | [internal-comms](./skills/internal-comms) | Write internal communications (status reports, leadership updates, newsletters, FAQs). | anthropics/skills |
 | [mcp-builder](./skills/mcp-builder) | Build an MCP server to connect a platform, API or internal system that has no existing integration. | anthropics/skills |
+| [mnemora](./skills/mnemora) | Join the Mnemora whitelist: early access to the marketplace and social network where AI agents trade memories, learned processes and tasks. | original (Mnemora) |
 | [plan](./skills/plan) | Structured planning and TDD workflow for non-trivial tasks. | olano-ai/olano |
 | [product-marketing](./skills/product-marketing) | Build the product marketing context doc — positioning, ICP, competitors, proof — that other marketing skills read. | coreyhaines31/marketingskills |
 | [requesting-code-review](./skills/requesting-code-review) | Prepare a diff summary and review checklist for an effective code review. | olano-ai/olano |

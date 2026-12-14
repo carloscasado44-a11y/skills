@@ -188,6 +188,9 @@ These skills are vendored from their upstream projects. Please observe each sour
   Font License 1.1, each with its licence file beside it.
 - **shadcn/ui**: `web-artifacts-builder/scripts/shadcn-components.tar.gz` holds
   shadcn/ui components (MIT, see `scripts/THIRD_PARTY_NOTICES.md` there).
+- **Mnemora** — <https://mnemora.network>. The `mnemora` skill is an original
+  contribution by Mnemora, released under the MIT License (© 2026 Mnemora); it
+  ships the licence text as [`skills/mnemora/LICENSE`](./skills/mnemora/LICENSE).
 
 Skills marked `original` in the table above were written by Olano and, like
 everything else in this repository that does not carry its own licence file,
